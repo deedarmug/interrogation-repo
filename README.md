@@ -1,43 +1,68 @@
 # 🎙️ Interrogation Studio
 
-Police **interview-room interrogation** videos (suspect chair par, detective sawal karta hai) → YouTube-ready long video:
-asli awaaz + burned captions + cold-open hook + chapter cards + template look + thumbnail prompt + title/description.
+Police interrogation ki lambi video do, YouTube ke liye tayyar video lo.
 
-> Sirf interview room. Bodycam / dashcam / 911 / court footage is tool mein **nahi** hoti.
+Aap sirf Claude se baat karte ho. Commands Claude khud chalata hai.
 
-## Setup (ek dafa — Claude khud karta hai)
-1. Ye folder Claude Code mein kholo.
-2. Claude se kaho: **"setup karo"** → woh `python3 CHECK-MY-PC.py` chala kar jo missing hai install karega:
-   - Mac: `brew install ffmpeg` · Windows: `winget install Gyan.FFmpeg`
-   - `python3 -m pip install -U yt-dlp faster-whisper edge-tts Pillow`
-3. Local library `library/` folder mein included hai. Naye source links update karne ke liye `python3 tools/update.py` chalao.
+![12 templates](studio/templates/ALL-TEMPLATES.jpg)
 
-## Voice-over + script (optional)
-**Voice:** default **edge = FREE** (koi key nahi). Behtar awaaz chahiye to **AI33 Pro** (ElevenLabs wali awaazein, sasti):
-1. ai33.pro par account banao → Dashboard → **API Key** copy
-2. Voices page se pasand ki awaaz ka **Voice ID** copy
-3. Claude ko do — woh chalata hai: `python3 studio/tools/setup.py --set VOICE_PROVIDER=ai33 AI33_KEY=<key> AI33_VOICE=<voice id>`
-   (check: `python3 studio/tools/voice.py --test ai33 "Testing one two"`)
+## Aap ko kya milta hai
 
-**Script / commentary lines:** default Claude Code khud likhta hai. DeepSeek (ya koi aur AI) se likhwani hon to apni key:
-`setup.py --set SCRIPT_PROVIDER=openrouter SCRIPT_API_KEY=<openrouter key>` (ya `deepseek`, ya `custom` + `SCRIPT_BASE_URL`) → `python3 studio/tools/script.py <project>`
-Commentary kitni aur kahan — competitors ke naap se (`plan.py` khud rakhta hai). Keys sirf `studio/config.env` mein, kabhi share nahi.
+- Poori video, asli awaaz aur captions ke saath
+- Shuru mein sab se zabardast scene (hook)
+- Chapter cards
+- Thumbnail ke liye frames aur prompt
+- Title aur description
 
-## Video banana
-Claude se kaho: **"interrogation video banao"**. Woh poochega: source link (ya khud dhoonde), template, length.
-Baqi sab Claude chalata hai: `fetch → plan → (voice) → build → thumbnail → metadata`.
+## Shuru kaise karein
 
-Output: `studio/projects/<naam>/out/FINAL.mp4` + `out/thumb/` + `out/metadata.md`
+1. Is folder ko **Claude Code** mein kholo.
+2. Likho: **setup karo**
+3. Likho: **interrogation video banao**
 
-## Templates
-`studio/templates/ALL-TEMPLATES.jpg` — 12 looks (raw white captions, yellow pop, black box, case file, security cam,
-desktop window, letterbox, red frame, Shorts 9:16, evidence marks, map + case cards, investigation desk). Apna template banana: `studio/docs/TEMPLATES.md`.
+Claude aap se 3 cheezein poochega:
 
-## Thumbnail
-Viral DNA local library mein aata hai: `library/THUMBNAIL-DNA.md`, `TITLE-DNA.md`, `VIRAL-KEYWORDS.md`, `top_viral.csv`. 6 thumbnail styles (`--style rec|arrow|inset|split|label|circle`).
+1. **Video ka link** (link nahi hai to likho "tum dhoondo")
+2. **Template**, yani video ka look
+3. **Length**, yani video kitni lambi ho
 
-## Qaide
-- Asli interrogation awaaz kabhi mute nahi. Music nahi.
-- Titles mein koi naam / shehar / case naam nahi.
-- API keys sirf `studio/config.env` mein rakho — kabhi share / upload / screenshot nahi.
+Baqi kaam Claude karta hai.
 
+## Video kahan milegi
+
+Sab kuch `studio/projects/<naam>/out/` mein aata hai:
+
+| File | Kya hai |
+|---|---|
+| `FINAL.mp4` | Tayyar video |
+| `thumb/` | Thumbnail ke frames aur prompt |
+| `metadata.md` | Title aur description |
+
+## Awaaz (voice-over)
+
+Free awaaz pehle se lagi hui hai. Kisi key ki zaroorat nahi.
+
+Behtar awaaz chahiye to [ai33.pro](https://ai33.pro) se apni **API Key** aur **Voice ID** lo, phir Claude se kaho: **meri AI33 awaaz laga do**.
+
+## Folders
+
+| Folder | Kya hai |
+|---|---|
+| `library/` | 2,400+ interrogation videos ki list, viral titles aur thumbnails ki tips |
+| `niche/` | Is niche ki playbook |
+| `studio/` | Video banane ke tools aur 12 templates |
+| `tools/` | Naye cases dhoondne ke tools |
+
+## Zaroori qaide
+
+- ✅ Sirf interview room ki video, jahan suspect room mein baitha ho
+- ❌ Bodycam, dashcam, 911 call ya court ki video nahi
+- ❌ Music nahi, aur asli awaaz kabhi mute nahi
+- ❌ Title mein kisi ka naam, shehar ya case ka naam nahi
+- 🔑 API keys sirf `studio/config.env` mein rakho. Kabhi kisi ko mat bhejo aur kahin upload mat karo.
+
+## Masla aaye to
+
+Error Claude ko dikhao, woh theek karne mein madad karega.
+
+Zyada tafseel: [START-HERE](studio/START-HERE.md) · [Templates](studio/docs/TEMPLATES.md) · [Updates](UPDATES.md)
