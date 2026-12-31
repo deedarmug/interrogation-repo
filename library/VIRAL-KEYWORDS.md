@@ -1,9 +1,17 @@
-# Viral keywords — competitors ke 2,000+ room-interrogation titles se
+# 🔥 Title mein kaunse lafz chalte hain
 
-Lafz → kitne titles mein aaya · median outlier `x` (views ÷ us channel ka median; 1.0 = normal, 2.0 = double).
-Title = **kirdaar** + **crime** + **aadat / twist** + **nateeja**. Misaal: *"Entitled Killer Mom Thinks She's Going Home — Then Cops Find The DNA"*
+Ye data competitors ke 2,000+ interrogation titles se hai.
 
-## Kirdaar (kaun)
+**Table kaise parhein:**
+- **Titles** = ye lafz kitne titles mein aaya
+- **Median x** = us channel ke normal se kitne guna views. 1.0 = normal, 2.0 = double
+
+**Title ka formula:** kirdaar + crime + aadat ya twist + nateeja
+
+Misaal: *"Entitled Killer Mom Thinks She's Going Home — Then Cops Find The DNA"*
+
+## Kirdaar (kaun hai)
+
 | Keyword | Titles | Median x |
 |---|---|---|
 | killer | 527 | x1.03 |
@@ -57,6 +65,7 @@ Title = **kirdaar** + **crime** + **aadat / twist** + **nateeja**. Misaal: *"Ent
 | stranger | 6 | x0.7 |
 
 ## Crime (kya hua)
+
 | Keyword | Titles | Median x |
 |---|---|---|
 | murder | 249 | x1.01 |
@@ -82,7 +91,8 @@ Title = **kirdaar** + **crime** + **aadat / twist** + **nateeja**. Misaal: *"Ent
 | cheating | 6 | x2.39 |
 | steal | 6 | x1.67 |
 
-## Kirdaar ki aadat (adjective)
+## Aadat (kirdaar kaisa hai)
+
 | Keyword | Titles | Median x |
 |---|---|---|
 | evil | 53 | x1.24 |
@@ -111,7 +121,8 @@ Title = **kirdaar** + **crime** + **aadat / twist** + **nateeja**. Misaal: *"Ent
 | genius | 7 | x6.17 |
 | psychopath | 7 | x4.05 |
 
-## Twist / saboot
+## Twist ya saboot
+
 | Keyword | Titles | Median x |
 |---|---|---|
 | caught | 113 | x1.08 |
@@ -140,6 +151,7 @@ Title = **kirdaar** + **crime** + **aadat / twist** + **nateeja**. Misaal: *"Ent
 | redhanded | 7 | x1.31 |
 
 ## Nateeja (anjaam)
+
 | Keyword | Titles | Median x |
 |---|---|---|
 | home | 93 | x1.25 |
@@ -152,8 +164,11 @@ Title = **kirdaar** + **crime** + **aadat / twist** + **nateeja**. Misaal: *"Ent
 | bars | 8 | x1.19 |
 | charged | 8 | x0.7 |
 
-## Slang / gaali (titles + thumbnails)
-Titles mein competitors censored likhte hain (K*LL, Bl**d). Thumbnail par: library/THUMBNAIL-DNA.md ki starred list (B*TCH, B*STARD, F*CK…).
+## Slang aur gaali
 
-## Note
-"Karen" is niche mein interrogation titles mein kam hai (bodycam / traffic stop ka lafz hai) — room videos mein kirdaar upar wali list se lo.
+- **Titles:** competitors lafz chhupa kar likhte hain (`K*LL`, `Bl**d`).
+- **Thumbnails:** `library/THUMBNAIL-DNA.md` ki starred list use karo (`B*TCH`, `B*STARD`, `F*CK`…).
+
+## Dhyan rahe
+
+"Karen" interrogation titles mein kam chalta hai, woh bodycam aur traffic stop ka lafz hai. Kirdaar upar wali list se lo.

@@ -1,19 +1,29 @@
-# ▶️ START HERE
+# ▶️ Yahan se shuru karo
 
-Claude Code mein ye folder kholo aur likho:
+Ye folder Claude Code mein kholo, phir likho:
 
-1. **"setup karo"** — PC check + install (ffmpeg, yt-dlp, faster-whisper, edge-tts, Pillow)
-2. Local `library/` folder check karo; naye source links ke liye `python3 tools/update.py` chalao
-3. **"interrogation video banao"** — Claude poochega: link (ya "tum dhoondo"), template, length
+1. **setup karo**
+   Claude aap ka PC check karega aur jo cheez nahi hai woh install karega (ffmpeg, yt-dlp, faster-whisper, edge-tts, Pillow).
+2. **interrogation video banao**
+   Claude poochega: video ka link (ya "tum dhoondo"), template, aur length.
 
-**Voice-over:** FREE edge default. AI33 Pro ki awaaz chahiye → ai33.pro se API Key + Voice ID lo, Claude ko do ("meri ai33 key ye hai …"). Script DeepSeek se likhwani ho → apni OpenRouter / DeepSeek key Claude ko do.
+Pehli video se pehle `studio/templates/ALL-TEMPLATES.jpg` kholo aur dekho kaunsa look pasand hai.
 
-Pehli video se pehle `studio/templates/ALL-TEMPLATES.jpg` dekh lo — kaunsa look pasand hai.
+Cases ki list `library/` folder mein hai. Naye links chahiye to Claude se kaho, woh `python3 tools/update.py` chala dega.
 
-| Kaam | Kitna waqt (12-core Mac) |
+## Awaaz aur script
+
+- **Awaaz:** free wali (edge) pehle se lagi hai. AI33 Pro ki awaaz chahiye to ai33.pro se API Key aur Voice ID lo, phir Claude ko do.
+- **Script:** Claude khud likhta hai. DeepSeek se likhwani ho to apni OpenRouter ya DeepSeek key Claude ko do.
+
+## Kitna waqt lagta hai
+
+| Kaam | Waqt (12-core Mac par) |
 |---|---|
-| 1 ghante ki source download + transcript | ~25-30 min |
-| 45 min final video render | ~15 min |
-| Preview (1 min) | ~1 min |
+| 1 ghante ki video download + transcript | ~25-30 min |
+| 45 min ki final video banana | ~15 min |
+| 1 min ka preview | ~1 min |
 
-Masla aaye to Claude ko error dikhao — woh theek karega. License ka masla → teacher.
+## Masla aaye to
+
+Error Claude ko dikhao, woh theek karega. License ka masla ho to teacher se baat karo.

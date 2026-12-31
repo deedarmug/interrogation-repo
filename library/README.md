@@ -1,15 +1,24 @@
-# library/
+# 📚 Library
 
+Yahan cases ki list aur viral videos ka data hai. Sab files pehle se is folder mein hain.
+
+Official channels ki nayi videos lane ke liye (`new.csv` mein aati hain):
 
 ```bash
-Library files is folder mein local hain. Naye uploads ke links ke liye:
 python3 tools/update.py
-python3 tools/update.py              # official channels ke naye uploads -> new.csv
 ```
+
+## Kaunsi file mein kya hai
+
 | File | Kya hai |
 |---|---|
-| `videos.csv` | sirf interview-room interrogations (10 min+), bodycam nahi |
-| `sources.csv` | original sources: police / sheriff / DA / news channels |
-| `competitors.csv` | interrogation niche ke competitor channels |
-| `TEMPLATE-BREAKDOWN.md` | competitors ke editing templates ka analysis |
-| `new.csv`, `seen.json`, `used.json` | tumhare PC ka apna (naye uploads / dekhe / use kiye) |
+| `videos.csv` | Interview room ki interrogations (10 min se lambi), bodycam nahi |
+| `sources.csv` | Asli sources: police, sheriff, DA aur news channels |
+| `competitors.csv` | Isi niche ke competitor channels |
+| `top_viral.csv` | Sab se zyada views wali videos |
+| `TITLE-DNA.md` | Viral titles ke formulas |
+| `THUMBNAIL-DNA.md` | Viral thumbnails kaise bante hain |
+| `VIRAL-KEYWORDS.md` | Kaunse lafz title mein chalte hain |
+| `COMMENTARY-DNA.md` | Narrator kitna aur kahan bole |
+| `TEMPLATE-BREAKDOWN.md` | Competitors ki editing ke styles |
+| `new.csv`, `seen.json`, `used.json` | Sirf aap ke PC ki files: nayi, dekhi hui aur use ki hui videos |

@@ -1,5 +1,7 @@
 # 🎙️ Interrogation Studio
 
-Student ko commands chalane ko **mat** kaho — tum (Claude) chalao. Poori instructions:
+Claude, sab commands **tum khud chalao**. Student ko commands chalane ko **mat** kaho.
+
+Poori instructions yahan hain:
 
 @studio/CLAUDE.md

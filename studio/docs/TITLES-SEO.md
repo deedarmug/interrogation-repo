@@ -1,17 +1,22 @@
-# TITLES + SEO
+# Title, description aur tags
 
-> Asli data wale formulas: `library/TITLE-DNA.md` + `library/VIRAL-KEYWORDS.md` (project ki local library mein available hain). Neeche basic formulas.
+Behtar formulas asli data ke saath yahan hain: `library/TITLE-DNA.md` aur `library/VIRAL-KEYWORDS.md`. Neeche sirf basic wale hain.
 
-## Formula (naam / shehar / case naam NAHI)
+## Title ke formulas
+
+**Naam, shehar ya case ka naam kabhi nahi.** `[Role]` ki jagah kirdaar likho.
+
 1. "[Role] Thinks He Can Talk His Way Out (It Doesn't Work)"
 2. "[Role] Doesn't Realize the Tape Is Already Rolling"
 3. "[Role] Realizes His Story Is Falling Apart"
 4. "[Role] Has No Idea What the Detective Already Knows"
 
-### Role words
-Cop · Detective · Deputy · Husband · Wife · Boyfriend · Neighbor · Teacher · Nurse · Pastor · Ex-Marine
+**Kirdaar:** Cop · Detective · Deputy · Husband · Wife · Boyfriend · Neighbor · Teacher · Nurse · Pastor · Ex-Marine
 
-## Description template
+## Description
+
+Ye copy karo, phir link aur chapters apni video ke hisaab se badlo:
+
 ```
 A full, unedited police interrogation.
 
@@ -28,10 +33,12 @@ This is real interview-room footage, presented for educational purposes.
 ```
 
 ## Tags
+
 interrogation, police interrogation, confession, true crime, detective, interview room,
 full interrogation, no commentary, raw footage, criminal psychology
 
 ## Thumbnail
-- Medium shot, subject looking into the camera
-- 4-5 word quote, line 1 WHITE, line 2 RED #FF0000
+
+- Suspect kamar tak dikhe aur camera ki taraf dekh raha ho
+- 4-5 lafz ki quote: pehli line WHITE, doosri line RED `#FF0000`
 - Brackets + battery + REC

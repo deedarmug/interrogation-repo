@@ -1,6 +1,24 @@
-# Commentary DNA — kitna narrator, kahan (14 competitor videos, naap 2026-12-08)
+# 🎤 Narrator kitna bole aur kahan
 
-Tareeqa: har video ka audio → Whisper transcript → har line DeepSeek se label (N = channel ka narrator, T = asli tape).
+Humne 14 competitor videos naapi (2026-12-08) ke narrator kitna bolta hai.
+
+## Seedha jawab
+
+- Narrator video ka **~8%** ho. 45 min ki video mein ye ~3.5-4 min banta hai.
+- **Shuru mein 45 second:** kaun hai, room mein kyun hai.
+- **Har chapter card par 25 second:** aage kya hone wala hai.
+- **Aakhir mein 30 second:** phir kya hua.
+
+Tool ye khud set karta hai (`edit.json` ka `vo_plan`).
+
+## Data se kya pata chala
+
+- Sab se zyada views wale 6 channels mein narrator **7-24%** hai. Pehle 2 min mein woh 45-100 second bolta hai.
+- Us ke baad har ~5-7 min par **15-55 second** bolta hai, jab scene badle ya naya evidence aane wala ho. Aakhir mein ek outro hota hai.
+- Jahan narrator ~0-2% hai (TruRed, Crime Circus, Only Interrogations), wahan views kam hain.
+- Stranger Crimes (67%) sab se alag hai, woh documentary jaisa hai.
+
+## Poora data
 
 | Channel | Views | Video | Narrator | % | Pehle 2 min | Blocks | Kahan (min:sec, lambai) |
 |---|---|---|---|---|---|---|---|
@@ -19,9 +37,4 @@ Tareeqa: har video ka audio → Whisper transcript → har line DeepSeek se labe
 | ON: Solved Crimes  | 0.7M | 44 min | 1.5 min | 3% | 0s | 2 | 29:47 (36s), 43:12 (52s) |
 | Only Interrogations | 0.6M | 42 min | 1.1 min | 3% | 0s | 1 | 40:35 (65s) |
 
-## Nateeja (tool ka default yahi hai — `edit.json vo_plan`)
-- **Median: ~8% narrator** (45 min video par ~3.5-4 min). Stranger Crimes (67%, documentary jaisa) outlier hai.
-- **Sab se zyada views wale 6 channels:** 7-24% narrator, pehle 2 min mein 45-100 s (intro: kaun hai, kyun room mein, hook).
-- Baad mein **15-55 s ke blocks, har ~5-7 min** (scene badalne / naya evidence se pehle context). Aakhir mein ek outro block (kya hua).
-- Jin channels ka narrator ~0-2% hai (TruRed, Crime Circus, Only Interrogations) unke views kam hain.
-- Default: intro 45 s + har chapter card 25 s + outro 30 s.
+**Kaise naapa:** har video ki awaaz se Whisper ne transcript banaya, phir DeepSeek ne har line par nishan lagaya ke channel ka narrator bol raha hai ya asli tape hai.
