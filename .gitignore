@@ -1,0 +1,12 @@
+# student ka apna kaam / keys — kabhi git mein nahi
+studio/projects/
+projects/
+studio/config.env
+config.env
+.env
+# misc
+__pycache__/
+*.pyc
+.DS_Store
+*.part
+studio/templates/S*/
