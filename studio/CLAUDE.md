@@ -12,7 +12,7 @@ Sab commands tum chalao, student ko **mat** kaho. Windows par `python3` ki jagah
 
 | Kahan | Kya hai | Faida |
 |---|---|---|
-| `library/videos.csv` | 2,300+ interview-room interrogations (har Monday nayi aati hain) | case dhoondne ki zaroorat nahi |
+| `library/videos.csv` | 2,700+ interview-room interrogations (har Monday nayi aati hain) | case dhoondne ki zaroorat nahi |
 | `library/top_viral.csv` | sab se zyada views wali 150 videos + outlier score | kaun si video kyun viral gayi |
 | `library/VIRAL-KEYWORDS.md` | kaunse lafz title mein hon to video average se upar jati hai (kirdaar: killer, mom, wife, cop, teen… · crime · twist: DNA, CCTV…) | viral topic chuno |
 | `library/TITLE-DNA.md` | competitors ke 10 winning title formulas + archetypes (Cop, Deputy, Babysitter, Karen…) | titles unhi ke style mein |

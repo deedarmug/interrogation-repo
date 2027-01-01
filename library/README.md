@@ -12,7 +12,7 @@ python3 tools/update.py
 
 | File | Kya hai |
 |---|---|
-| `videos.csv` | Interview room ki interrogations (10 min se lambi), bodycam nahi |
+| `videos.csv` | Interview room ki interrogations (10 min se lambi), bodycam nahi. `published` column mein upload ki tareekh hai; khali ho to maloom nahi |
 | `sources.csv` | Asli sources: police, sheriff, DA aur news channels |
 | `competitors.csv` | Isi niche ke competitor channels |
 | `top_viral.csv` | Sab se zyada views wali videos |

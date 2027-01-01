@@ -48,7 +48,7 @@ Behtar awaaz chahiye to [ai33.pro](https://ai33.pro) se apni **API Key** aur **V
 
 | Folder | Kya hai |
 |---|---|
-| `library/` | 2,400+ interrogation videos ki list, viral titles aur thumbnails ki tips |
+| `library/` | 2,700+ interrogation videos ki list, viral titles aur thumbnails ki tips |
 | `niche/` | Is niche ki playbook |
 | `studio/` | Video banane ke tools aur 12 templates |
 | `tools/` | Naye cases dhoondne ke tools |
